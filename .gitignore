@@ -137,6 +137,7 @@ celerybeat.pid
 env/
 venv/
 ENV/
+Escuela/
 env.bak/
 venv.bak/
 
